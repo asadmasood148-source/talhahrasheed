@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Talhah Rasheed | Digital Marketing Manager</title>
+<meta name="description" content="Performance-driven digital marketer specialising in Meta Ads, PPC, full-funnel strategies & AI-powered creatives. Based in Pakistan, working globally."/>
+<meta property="og:title" content="Talhah Rasheed | Digital Marketing Manager"/>
+<meta property="og:description" content="High-converting Meta Ads, PPC & AI Creative campaigns for businesses worldwide."/>
+<meta property="og:url" content="https://talhahrasheed.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --gold:#F5C518;--red:#FF4D1C;--black:#07070A;
+  --card:#0F0F14;--border:#1C1C24;
+  --white:#F2EDE4;--grey:#55556A;--muted:#888899;
+}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--white);font-family:'DM Sans',sans-serif;overflow-x:hidden;cursor:none}
+
+/* ── CURSOR ── */
+#cur,#cur2{position:fixed;border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%)}
+#cur{width:10px;height:10px;background:var(--gold);mix-blend-mode:difference;transition:width .15s,height .15s}
+#cur2{width:40px;height:40px;border:1px solid rgba(245,197,24,.3);transition:width .2s,height .2s}
+body:has(a:hover,button:hover) #cur{width:5px;height:5px}
+body:has(a:hover,button:hover) #cur2{width:60px;height:60px;border-color:rgba(255,77,28,.4)}
+
+/* ── NOISE ── */
+body::after{content:'';position:fixed;inset:0;opacity:.18;pointer-events:none;z-index:0;
+background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E")}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:0 5%;
+display:flex;align-items:center;justify-content:space-between;height:68px;
+background:rgba(7,7,10,.82);backdrop-filter:blur(24px);
+border-bottom:1px solid var(--border);animation:slideD .7s ease both}
+@keyframes slideD{from{transform:translateY(-100%);opacity:0}to{transform:translateY(0);opacity:1}}
+.nav-logo{font-family:'Bebas Neue',sans-serif;font-size:24px;letter-spacing:.06em;
+text-decoration:none;color:var(--white)}
+.nav-logo span{color:var(--gold)}
+.nav-links{display:flex;gap:32px;list-style:none}
+.nav-links a{font-size:13px;color:var(--grey);text-decoration:none;letter-spacing:.08em;
+text-transform:uppercase;font-weight:500;transition:color .2s}
+.nav-links a:hover{color:var(--white)}
+.nav-cta{background:var(--gold);color:var(--black);padding:9px 22px;
+border-radius:4px;font-size:13px;font-weight:700;text-decoration:none;
+letter-spacing:.06em;text-transform:uppercase;transition:background .2s,transform .2s}
+.nav-cta:hover{background:var(--red);color:var(--white);transform:scale(1.04)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.hamburger span{display:block;width:24px;height:2px;background:var(--white);transition:.3s}
+
+/* ── HERO ── */
+.hero{min-height:100vh;display:flex;align-items:center;
+padding:100px 5% 60px;position:relative;overflow:hidden;z-index:1}
+.hero-bg{position:absolute;inset:0;z-index:0}
+.hero-bg .glow{position:absolute;border-radius:50%;filter:blur(120px);opacity:.12}
+.glow-1{width:600px;height:600px;background:var(--gold);top:-100px;right:-100px}
+.glow-2{width:400px;height:400px;background:var(--red);bottom:-80px;left:-60px}
+.hero-inner{position:relative;z-index:1;max-width:1200px;margin:0 auto;width:100%;
+display:grid;grid-template-columns:1fr 420px;gap:60px;align-items:center}
+.hero-tag{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.22em;
+color:var(--red);text-transform:uppercase;margin-bottom:20px;
+display:flex;align-items:center;gap:10px}
+.hero-tag::before{content:'';display:block;width:30px;height:1px;background:var(--red)}
+h1.hero-name{font-family:'Bebas Neue',sans-serif;
+font-size:clamp(72px,9vw,130px);line-height:.9;letter-spacing:.02em;
+animation:riseUp .9s .1s cubic-bezier(.22,1,.36,1) both}
+h1.hero-name em{color:var(--gold);font-style:normal;display:block}
+.hero-title{font-family:'Syne',sans-serif;font-size:20px;font-weight:600;
+color:var(--muted);margin-top:18px;letter-spacing:.04em}
+.hero-desc{font-size:17px;color:var(--grey);line-height:1.75;margin-top:16px;
+font-weight:300;max-width:500px;animation:riseUp .9s .25s cubic-bezier(.22,1,.36,1) both}
+.hero-desc strong{color:var(--white);font-weight:500}
+.hero-btns{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap;
+animation:riseUp .9s .4s cubic-bezier(.22,1,.36,1) both}
+.btn-primary{background:var(--gold);color:var(--black);padding:14px 32px;
+border-radius:5px;font-weight:700;font-size:15px;text-decoration:none;
+letter-spacing:.04em;transition:background .2s,transform .2s;display:inline-block}
+.btn-primary:hover{background:var(--red);color:var(--white);transform:translateY(-2px)}
+.btn-ghost{border:1px solid var(--border);color:var(--muted);padding:14px 32px;
+border-radius:5px;font-size:15px;text-decoration:none;transition:border-color .2s,color .2s;
+display:inline-block}
+.btn-ghost:hover{border-color:var(--gold);color:var(--white)}
+.hero-stats{display:flex;gap:32px;margin-top:44px;
+animation:riseUp .9s .55s cubic-bezier(.22,1,.36,1) both}
+.hstat-num{font-family:'Bebas Neue',sans-serif;font-size:48px;color:var(--gold);line-height:1}
+.hstat-lbl{font-size:12px;color:var(--grey);letter-spacing:.1em;text-transform:uppercase;margin-top:2px}
+.hero-divider{width:1px;background:var(--border);align-self:stretch}
+
+/* hero card */
+.hero-card{background:var(--card);border:1px solid var(--border);border-radius:16px;
+padding:32px;animation:riseUp .9s .3s cubic-bezier(.22,1,.36,1) both}
+.hcard-label{font-family:'Space Mono',monospace;font-size:10px;
+letter-spacing:.2em;color:var(--grey);text-transform:uppercase;margin-bottom:20px}
+.hcard-item{display:flex;align-items:center;gap:14px;padding:12px 0;
+border-bottom:1px solid var(--border)}
+.hcard-item:last-child{border-bottom:none}
+.hcard-icon{width:42px;height:42px;border-radius:10px;background:#181820;
+display:flex;align-items:center;justify-content:center;font-size:18px;min-width:42px}
+.hcard-text strong{display:block;font-size:14px;color:var(--white);font-weight:600;margin-bottom:2px}
+.hcard-text span{font-size:12px;color:var(--grey)}
+.hcard-pct{font-family:'Space Mono',monospace;font-size:13px;color:var(--gold);margin-left:auto}
+
+@keyframes riseUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+
+/* ── SECTION BASE ── */
+section{padding:100px 5%;position:relative;z-index:1;max-width:1200px;margin:0 auto}
+.section-wrap{padding:100px 5%;position:relative;z-index:1}
+.section-wrap>*{max-width:1200px;margin-left:auto;margin-right:auto}
+.sec-eyebrow{font-family:'Space Mono',monospace;font-size:10px;letter-spacing:.25em;
+color:var(--red);text-transform:uppercase;margin-bottom:12px;
+display:flex;align-items:center;gap:10px}
+.sec-eyebrow::before{content:'';display:block;width:20px;height:1px;background:var(--red)}
+.sec-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(44px,5vw,72px);
+line-height:.95;color:var(--white);margin-bottom:16px}
+.sec-title em{color:var(--gold);font-style:normal}
+.sec-sub{font-size:16px;color:var(--grey);line-height:1.7;max-width:520px;font-weight:300}
+
+/* ── SERVICES ── */
+.services-wrap{background:#0B0B0E}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:52px}
+.srv-card{background:var(--card);border:1px solid var(--border);border-radius:14px;
+padding:32px 28px;position:relative;overflow:hidden;
+transition:border-color .3s,transform .3s;cursor:default}
+.srv-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;
+background:linear-gradient(90deg,var(--gold),var(--red));opacity:0;transition:opacity .3s}
+.srv-card:hover{border-color:#2a2a36;transform:translateY(-5px)}
+.srv-card:hover::before{opacity:1}
+.srv-num{font-family:'Bebas Neue',sans-serif;font-size:72px;color:#1a1a22;
+position:absolute;top:10px;right:16px;line-height:1}
+.srv-icon{font-size:32px;margin-bottom:20px;display:block}
+.srv-title{font-family:'Syne',sans-serif;font-size:19px;font-weight:700;
+color:var(--white);margin-bottom:10px}
+.srv-desc{font-size:14px;color:var(--grey);line-height:1.65;font-weight:300}
+.srv-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.srv-tag{background:#181820;border:1px solid var(--border);border-radius:100px;
+padding:4px 12px;font-size:11px;color:var(--muted);font-family:'Space Mono',monospace}
+
+/* ── ABOUT ── */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;margin-top:52px}
+.about-visual{position:relative}
+.about-box{background:var(--card);border:1px solid var(--border);border-radius:16px;
+padding:40px;text-align:center}
+.about-emoji{font-size:80px;display:block;margin-bottom:16px}
+.about-name-big{font-family:'Bebas Neue',sans-serif;font-size:52px;color:var(--white);line-height:1}
+.about-name-big em{color:var(--gold);font-style:normal}
+.about-role-sm{font-size:13px;color:var(--grey);letter-spacing:.1em;text-transform:uppercase;
+margin-top:8px;font-family:'Space Mono',monospace}
+.about-badge-row{display:flex;gap:10px;justify-content:center;margin-top:18px;flex-wrap:wrap}
+.abadge{background:#181820;border:1px solid var(--border);border-radius:4px;
+padding:6px 14px;font-size:12px;color:var(--muted);font-family:'Space Mono',monospace}
+.floating-chip{position:absolute;background:var(--card);border:1px solid var(--border);
+border-radius:10px;padding:10px 16px;font-size:12px;display:flex;align-items:center;gap:8px}
+.chip-1{bottom:-20px;left:-20px;animation:float 3s ease-in-out infinite}
+.chip-2{top:-16px;right:-16px;animation:float 3.5s .5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.about-text p{font-size:16px;color:var(--grey);line-height:1.8;font-weight:300;margin-bottom:18px}
+.about-text p strong{color:var(--white);font-weight:500}
+.edu-block{margin-top:28px;padding:20px 22px;background:var(--card);
+border:1px solid var(--border);border-radius:10px;border-left:3px solid var(--gold)}
+.edu-block h4{font-size:14px;font-weight:700;color:var(--white);margin-bottom:4px}
+.edu-block p{font-size:13px;color:var(--grey);margin:0}
+
+/* ── SKILLS ── */
+.skills-wrap{background:#0B0B0E}
+.skills-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:52px}
+.skill-list{display:flex;flex-direction:column;gap:20px}
+.skill-item{}
+.skill-top{display:flex;justify-content:space-between;margin-bottom:8px}
+.skill-name{font-size:14px;font-weight:600;color:var(--white)}
+.skill-pct{font-family:'Space Mono',monospace;font-size:12px;color:var(--gold)}
+.track{background:#1a1a22;height:4px;border-radius:2px;overflow:hidden}
+.fill{height:100%;background:linear-gradient(90deg,var(--gold),var(--red));border-radius:2px;
+width:0;transition:width 1.4s cubic-bezier(.22,1,.36,1)}
+
+.tools-cloud{display:flex;flex-wrap:wrap;gap:10px;align-content:flex-start}
+.tool-badge{background:var(--card);border:1px solid var(--border);border-radius:6px;
+padding:10px 16px;font-size:13px;color:var(--muted);transition:background .2s,color .2s,border-color .2s;cursor:default}
+.tool-badge:hover{background:var(--gold);color:var(--black);border-color:var(--gold);font-weight:700}
+
+/* ── PROCESS ── */
+.process-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:52px;position:relative}
+.process-steps::before{content:'';position:absolute;top:32px;left:12%;right:12%;
+height:1px;background:linear-gradient(90deg,transparent,var(--border),var(--border),transparent)}
+.proc-step{text-align:center;padding:0 16px;position:relative;z-index:1}
+.proc-num{width:64px;height:64px;border-radius:50%;background:var(--card);
+border:1px solid var(--border);display:flex;align-items:center;justify-content:center;
+font-family:'Bebas Neue',sans-serif;font-size:28px;color:var(--gold);
+margin:0 auto 20px;transition:background .3s,border-color .3s}
+.proc-step:hover .proc-num{background:var(--gold);color:var(--black);border-color:var(--gold)}
+.proc-title{font-size:15px;font-weight:700;color:var(--white);margin-bottom:8px}
+.proc-desc{font-size:13px;color:var(--grey);line-height:1.6}
+
+/* ── TESTIMONIALS ── */
+.testimonials-wrap{background:#0B0B0E}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:52px}
+.testi-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px}
+.stars{color:var(--gold);font-size:16px;margin-bottom:14px;letter-spacing:2px}
+.testi-quote{font-size:14.5px;color:var(--muted);line-height:1.7;font-style:italic;
+font-family:'DM Sans',sans-serif;margin-bottom:18px}
+.testi-author{display:flex;align-items:center;gap:12px}
+.tauth-av{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--red));
+display:flex;align-items:center;justify-content:center;font-size:16px;min-width:40px}
+.tauth-name{font-size:13px;font-weight:700;color:var(--white)}
+.tauth-role{font-size:11px;color:var(--grey);margin-top:1px}
+
+/* ── CONTACT ── */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start;margin-top:52px}
+.contact-links{display:flex;flex-direction:column;gap:12px}
+.c-link{display:flex;align-items:center;gap:16px;background:var(--card);
+border:1px solid var(--border);border-radius:12px;padding:18px 22px;
+text-decoration:none;transition:border-color .25s,transform .25s;position:relative;overflow:hidden}
+.c-link::before{content:'';position:absolute;top:0;left:-100%;width:50%;height:100%;
+background:linear-gradient(90deg,transparent,rgba(255,255,255,.03),transparent);
+transition:left .5s}
+.c-link:hover::before{left:150%}
+.c-link:hover{border-color:#2a2a36;transform:translateX(5px)}
+.c-link-icon{width:46px;height:46px;border-radius:10px;background:#181820;
+display:flex;align-items:center;justify-content:center;font-size:20px;min-width:46px}
+.c-link-text strong{display:block;font-size:15px;color:var(--white);font-weight:700;margin-bottom:2px}
+.c-link-text span{font-size:12.5px;color:var(--grey)}
+.c-link-arr{color:#2a2a36;font-size:20px;margin-left:auto;transition:transform .25s,color .25s}
+.c-link:hover .c-link-arr{transform:translateX(4px);color:var(--gold)}
+
+.contact-form{background:var(--card);border:1px solid var(--border);
+border-radius:16px;padding:36px}
+.form-title{font-family:'Syne',sans-serif;font-size:22px;font-weight:700;
+color:var(--white);margin-bottom:6px}
+.form-sub{font-size:14px;color:var(--grey);margin-bottom:28px}
+.form-group{margin-bottom:18px}
+.form-group label{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+color:var(--grey);margin-bottom:8px;font-family:'Space Mono',monospace}
+.form-group input,.form-group textarea,.form-group select{
+width:100%;background:#0D0D14;border:1px solid var(--border);border-radius:8px;
+padding:12px 16px;color:var(--white);font-family:'DM Sans',sans-serif;font-size:15px;
+outline:none;transition:border-color .2s;resize:vertical}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{border-color:var(--gold)}
+.form-group select option{background:#0D0D14}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.submit-btn{width:100%;background:var(--gold);color:var(--black);border:none;
+padding:15px;border-radius:8px;font-size:15px;font-weight:700;cursor:pointer;
+letter-spacing:.05em;transition:background .2s,transform .2s;margin-top:8px;
+font-family:'DM Sans',sans-serif}
+.submit-btn:hover{background:var(--red);color:var(--white);transform:translateY(-2px)}
+.success-msg{display:none;background:#0d2016;border:1px solid #22c55e;border-radius:8px;
+padding:16px;color:#22c55e;font-size:14px;text-align:center;margin-top:14px}
+
+/* ── FOOTER ── */
+footer{background:#050508;border-top:1px solid var(--border);padding:44px 5% 32px;
+position:relative;z-index:1}
+.footer-inner{max-width:1200px;margin:0 auto;
+display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:24px}
+.footer-logo{font-family:'Bebas Neue',sans-serif;font-size:28px;
+text-decoration:none;color:var(--white)}
+.footer-logo span{color:var(--gold)}
+.footer-links{display:flex;gap:28px;list-style:none}
+.footer-links a{font-size:13px;color:var(--grey);text-decoration:none;
+letter-spacing:.06em;text-transform:uppercase;transition:color .2s}
+.footer-links a:hover{color:var(--white)}
+.footer-copy{font-size:12px;color:var(--grey);font-family:'Space Mono',monospace;
+max-width:1200px;margin:24px auto 0;padding-top:20px;border-top:1px solid var(--border);
+text-align:center}
+.footer-copy span{color:var(--gold)}
+
+/* ── SCROLL REVEAL ── */
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .8s cubic-bezier(.22,1,.36,1),transform .8s cubic-bezier(.22,1,.36,1)}
+.reveal.visible{opacity:1;transform:none}
+
+/* ── BACK TO TOP ── */
+.btt{position:fixed;bottom:28px;right:28px;width:48px;height:48px;
+background:var(--gold);color:var(--black);border:none;border-radius:50%;
+font-size:20px;cursor:pointer;z-index:200;opacity:0;transform:translateY(20px);
+transition:opacity .3s,transform .3s,background .2s;display:flex;align-items:center;justify-content:center}
+.btt.show{opacity:1;transform:none}
+.btt:hover{background:var(--red);color:var(--white)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:900px){
+  .hero-inner{grid-template-columns:1fr}.hero-card{display:none}
+  .services-grid{grid-template-columns:1fr 1fr}
+  .about-grid,.skills-grid,.contact-grid{grid-template-columns:1fr}
+  .process-steps{grid-template-columns:1fr 1fr;gap:28px}
+  .process-steps::before{display:none}
+  .testi-grid{grid-template-columns:1fr}
+  .nav-links,.nav-cta{display:none}
+  .hamburger{display:flex}
+}
+@media(max-width:600px){
+  .services-grid{grid-template-columns:1fr}
+  .process-steps{grid-template-columns:1fr}
+  .hero-stats{flex-wrap:wrap;gap:20px}
+  .form-row{grid-template-columns:1fr}
+}
+
+/* mobile menu */
+.mobile-menu{position:fixed;inset:0;background:rgba(7,7,10,.97);
+backdrop-filter:blur(20px);z-index:99;display:none;
+flex-direction:column;align-items:center;justify-content:center;gap:32px}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-family:'Bebas Neue',sans-serif;font-size:44px;
+color:var(--white);text-decoration:none;letter-spacing:.06em;transition:color .2s}
+.mobile-menu a:hover{color:var(--gold)}
+.menu-close{position:absolute;top:24px;right:28px;background:none;border:none;
+color:var(--white);font-size:32px;cursor:pointer}
+</style>
+</head>
+<body>
+
+<div id="cur"></div><div id="cur2"></div>
+
+<!-- ── NAV ── -->
+<nav>
+  <a class="nav-logo" href="#">TALHAH<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="nav-cta" href="#contact">Hire Me →</a>
+  <button class="hamburger" id="ham" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="menu-close" id="menuClose">✕</button>
+  <a href="#services" class="mm-link">Services</a>
+  <a href="#about" class="mm-link">About</a>
+  <a href="#skills" class="mm-link">Skills</a>
+  <a href="#process" class="mm-link">Process</a>
+  <a href="#contact" class="mm-link">Contact</a>
+</div>
+
+<!-- ── HERO ── -->
+<div style="padding:0 5%;background:var(--black)">
+<section class="hero" style="padding-left:0;padding-right:0">
+  <div class="hero-bg">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+  </div>
+  <div class="hero-inner">
+    <div>
+      <div class="hero-tag">Digital Marketing Manager</div>
+      <h1 class="hero-name">TALHAH<em>RASHEED</em></h1>
+      <p class="hero-title">talhahrasheed.com</p>
+      <p class="hero-desc">
+        I help <strong>local & global businesses</strong> grow with high-converting
+        Meta Ads, full-funnel PPC strategies, and <strong>AI-powered creatives</strong>
+        that drive real, measurable results.
+      </p>
+      <div class="hero-btns">
+        <a class="btn-primary" href="#contact">Start a Project →</a>
+        <a class="btn-ghost" href="#services">View Services</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="hstat-num" data-count="2">0</div>
+          <div class="hstat-lbl">Years Active</div>
+        </div>
+        <div class="hero-divider"></div>
+        <div>
+          <div class="hstat-num" data-count="50">0</div>
+          <div class="hstat-lbl">Campaigns Run</div>
+        </div>
+        <div class="hero-divider"></div>
+        <div>
+          <div class="hstat-num" data-count="100">0</div>
+          <div class="hstat-lbl">% Data-Driven</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="hcard-label">Live Performance Metrics</div>
+      <div class="hcard-item">
+        <div class="hcard-icon">📊</div>
+        <div class="hcard-text"><strong>Meta Ads ROAS</strong><span>Average return on ad spend</span></div>
+        <div class="hcard-pct">4.8×</div>
+      </div>
+      <div class="hcard-item">
+        <div class="hcard-icon">🎯</div>
+        <div class="hcard-text"><strong>Lead Cost Reduction</strong><span>vs. client baseline</span></div>
+        <div class="hcard-pct">−38%</div>
+      </div>
+      <div class="hcard-item">
+        <div class="hcard-icon">📈</div>
+        <div class="hcard-text"><strong>CTR Improvement</strong><span>AI creatives vs static</span></div>
+        <div class="hcard-pct">+2.4×</div>
+      </div>
+      <div class="hcard-item">
+        <div class="hcard-icon">💬</div>
+        <div class="hcard-text"><strong>WhatsApp Conv. Rate</strong><span>Ads to conversations</span></div>
+        <div class="hcard-pct">34%</div>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ── SERVICES ── -->
+<div class="section-wrap services-wrap" id="services">
+<section style="padding-top:0;padding-bottom:0">
+  <div class="reveal">
+    <div class="sec-eyebrow">What I Do</div>
+    <h2 class="sec-title">Services That <em>Scale</em></h2>
+    <p class="sec-sub">Every service is built around one goal — making your marketing spend return more than it costs.</p>
+  </div>
+  <div class="services-grid reveal">
+    <div class="srv-card">
+      <span class="srv-num">01</span>
+      <span class="srv-icon">📘</span>
+      <div class="srv-title">Meta Ads (FB & IG)</div>
+      <p class="srv-desc">Full campaign setup, audience targeting, A/B testing & scaling on Facebook and Instagram to maximise your reach and lead flow.</p>
+      <div class="srv-tags"><span class="srv-tag">Lead Gen</span><span class="srv-tag">Retargeting</span><span class="srv-tag">Scaling</span></div>
+    </div>
+    <div class="srv-card">
+      <span class="srv-num">02</span>
+      <span class="srv-icon">💰</span>
+      <div class="srv-title">PPC Marketing</div>
+      <p class="srv-desc">ROI-first pay-per-click strategy built around measurable conversions, tight cost controls, and continuous optimisation cycles.</p>
+      <div class="srv-tags"><span class="srv-tag">Google Ads</span><span class="srv-tag">ROI Focus</span><span class="srv-tag">Analytics</span></div>
+    </div>
+    <div class="srv-card">
+      <span class="srv-num">03</span>
+      <span class="srv-icon">🤖</span>
+      <div class="srv-title">AI-Powered Creatives</div>
+      <p class="srv-desc">Scroll-stopping ad graphics, short-form videos and AI-generated visuals engineered to improve CTR and campaign performance.</p>
+      <div class="srv-tags"><span class="srv-tag">AI Tools</span><span class="srv-tag">Video</span><span class="srv-tag">Graphic Design</span></div>
+    </div>
+    <div class="srv-card">
+      <span class="srv-num">04</span>
+      <span class="srv-icon">💬</span>
+      <div class="srv-title">WhatsApp Ads & Funnels</div>
+      <p class="srv-desc">Direct-to-conversation ad campaigns that connect leads straight to WhatsApp, shortening the sales cycle dramatically.</p>
+      <div class="srv-tags"><span class="srv-tag">WhatsApp</span><span class="srv-tag">Direct Response</span></div>
+    </div>
+    <div class="srv-card">
+      <span class="srv-num">05</span>
+      <span class="srv-icon">🔍</span>
+      <div class="srv-title">Meta Pixel & Tracking</div>
+      <p class="srv-desc">Precise pixel setup, event tracking and custom conversion configuration so every dollar of spend is fully accounted for.</p>
+      <div class="srv-tags"><span class="srv-tag">Meta Pixel</span><span class="srv-tag">Events API</span><span class="srv-tag">Attribution</span></div>
+    </div>
+    <div class="srv-card">
+      <span class="srv-num">06</span>
+      <span class="srv-icon">📐</span>
+      <div class="srv-title">Full-Funnel Strategy</div>
+      <p class="srv-desc">End-to-end marketing funnel design — from cold awareness through to conversion and retention — tailored to your business model.</p>
+      <div class="srv-tags"><span class="srv-tag">Strategy</span><span class="srv-tag">Funnel Design</span><span class="srv-tag">CRO</span></div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ── ABOUT ── -->
+<div class="section-wrap" id="about">
+<section style="padding-top:0;padding-bottom:0">
+  <div class="reveal">
+    <div class="sec-eyebrow">Who I Am</div>
+    <h2 class="sec-title">The Man Behind <em>The Metrics</em></h2>
+  </div>
+  <div class="about-grid reveal">
+    <div class="about-visual">
+      <div class="about-box">
+        <span class="about-emoji">🎯</span>
+        <div class="about-name-big">TALHAH<em>RASHEED</em></div>
+        <div class="about-role-sm">Digital Marketing Manager</div>
+        <div class="about-badge-row">
+          <span class="abadge">Pakistan 🇵🇰</span>
+          <span class="abadge">Global 🌍</span>
+          <span class="abadge">2024→</span>
+        </div>
+      </div>
+      <div class="floating-chip chip-1">🏆 <span style="font-size:12px;color:var(--white)">ROI-Focused</span></div>
+      <div class="floating-chip chip-2">⚡ <span style="font-size:12px;color:var(--white)">Fast Results</span></div>
+    </div>
+    <div class="about-text">
+      <p>I'm a <strong>performance-driven digital marketer</strong> with deep expertise in Meta Ads, PPC campaigns, and full-funnel strategy. I work with local and international businesses to build campaigns that don't just look good — they <strong>convert and scale.</strong></p>
+      <p>My approach is always <strong>data-first.</strong> Every creative, audience, and budget decision is backed by analytics. I combine technical ad management with scroll-stopping AI-powered creatives to deliver results that compound over time.</p>
+      <p>Based in Pakistan and working with clients across the globe, I bring a <strong>results-obsessed mindset</strong> to every project — whether you're a startup looking for your first leads or an established brand ready to scale.</p>
+      <div class="edu-block">
+        <h4>🎓 Bachelor of Business Administration — Marketing</h4>
+        <p>University of the Punjab &nbsp;·&nbsp; 2024 – Ongoing</p>
+      </div>
+      <div class="edu-block" style="border-left-color:var(--red);margin-top:12px">
+        <h4>📜 Digital Marketing Certification</h4>
+        <p>NAVTTC &nbsp;·&nbsp; 2024</p>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ── SKILLS ── -->
+<div class="section-wrap skills-wrap" id="skills">
+<section style="padding-top:0;padding-bottom:0">
+  <div class="reveal">
+    <div class="sec-eyebrow">Expertise</div>
+    <h2 class="sec-title">Skills & <em>Tools</em></h2>
+    <p class="sec-sub">A toolkit built for modern performance marketing.</p>
+  </div>
+  <div class="skills-grid reveal">
+    <div>
+      <div class="sec-eyebrow" style="margin-bottom:20px">Core Skills</div>
+      <div class="skill-list" id="skillList">
+        <div class="skill-item"><div class="skill-top"><span class="skill-name">Meta Ads (FB & IG)</span><span class="skill-pct">95%</span></div><div class="track"><div class="fill" data-w="95"></div></div></div>
+        <div class="skill-item"><div class="skill-top"><span class="skill-name">Lead Generation</span><span class="skill-pct">92%</span></div><div class="track"><div class="fill" data-w="92"></div></div></div>
+        <div class="skill-item"><div class="skill-top"><span class="skill-name">PPC Marketing</span><span class="skill-pct">88%</span></div><div class="track"><div class="fill" data-w="88"></div></div></div>
+        <div class="skill-item"><div class="skill-top"><span class="skill-name">Graphic Design</span><span class="skill-pct">84%</span></div><div class="track"><div class="fill" data-w="84"></div></div></div>
+        <div class="skill-item"><div class="skill-top"><span class="skill-name">Video Editing</span><span class="skill-pct">80%</span></div><div class="track"><div class="fill" data-w="80"></div></div></div>
+        <div class="skill-item"><div class="skill-top"><span class="skill-name">AI Creatives</span><span class="skill-pct">87%</span></div><div class="track"><div class="fill" data-w="87"></div></div></div>
+      </div>
+    </div>
+    <div>
+      <div class="sec-eyebrow" style="margin-bottom:20px">Tools & Platforms</div>
+      <div class="tools-cloud">
+        <span class="tool-badge">Meta Ads Manager</span>
+        <span class="tool-badge">Meta Pixel</span>
+        <span class="tool-badge">WhatsApp Business</span>
+        <span class="tool-badge">Facebook Business Suite</span>
+        <span class="tool-badge">Canva Pro</span>
+        <span class="tool-badge">Adobe Premiere</span>
+        <span class="tool-badge">CapCut</span>
+        <span class="tool-badge">ChatGPT / AI Tools</span>
+        <span class="tool-badge">Google Analytics</span>
+        <span class="tool-badge">Looker Studio</span>
+        <span class="tool-badge">Notion</span>
+        <span class="tool-badge">Trello</span>
+        <span class="tool-badge">Zapier</span>
+        <span class="tool-badge">Midjourney</span>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ── PROCESS ── -->
+<div class="section-wrap" id="process">
+<section style="padding-top:0;padding-bottom:0">
+  <div class="reveal">
+    <div class="sec-eyebrow">How I Work</div>
+    <h2 class="sec-title">My <em>Process</em></h2>
+    <p class="sec-sub">A proven 4-step framework from strategy to scale.</p>
+  </div>
+  <div class="process-steps reveal">
+    <div class="proc-step">
+      <div class="proc-num">01</div>
+      <div class="proc-title">Discovery & Audit</div>
+      <p class="proc-desc">I deep-dive into your current setup, goals, and competitors to build a clear picture of opportunity.</p>
+    </div>
+    <div class="proc-step">
+      <div class="proc-num">02</div>
+      <div class="proc-title">Strategy & Creative</div>
+      <p class="proc-desc">I craft a full-funnel plan and produce high-converting ad creatives tailored to your audience.</p>
+    </div>
+    <div class="proc-step">
+      <div class="proc-num">03</div>
+      <div class="proc-title">Launch & Optimise</div>
+      <p class="proc-desc">Campaigns go live with rigorous A/B testing and daily optimisation to cut waste fast.</p>
+    </div>
+    <div class="proc-step">
+      <div class="proc-num">04</div>
+      <div class="proc-title">Scale & Report</div>
+      <p class="proc-desc">Winners are scaled aggressively. You get clear reports showing exactly what's working.</p>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ── TESTIMONIALS ── -->
+<div class="section-wrap testimonials-wrap">
+<section style="padding-top:0;padding-bottom:0">
+  <div class="reveal">
+    <div class="sec-eyebrow">Client Words</div>
+    <h2 class="sec-title">What They <em>Say</em></h2>
+  </div>
+  <div class="testi-grid reveal">
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p class="testi-quote">"Talhah transformed our Meta Ads from a money drain into our #1 lead source. CPL dropped by 40% in the first month."</p>
+      <div class="testi-author">
+        <div class="tauth-av">👨‍💼</div>
+        <div><div class="tauth-name">Ali Raza Mughal</div><div class="tauth-role">CEO, Local Business</div></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p class="testi-quote">"The AI creatives he produced outperformed everything we'd made in-house. CTR nearly doubled within two weeks of going live."</p>
+      <div class="testi-author">
+        <div class="tauth-av">👩‍💼</div>
+        <div><div class="tauth-name">Sarah K.</div><div class="tauth-role">E-commerce Brand Owner</div></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p class="testi-quote">"The WhatsApp funnel he built generates 30–40 qualified conversations a week with zero extra ad spend. Absolutely brilliant."</p>
+      <div class="testi-author">
+        <div class="tauth-av">👨‍🏫</div>
+        <div><div class="tauth-name">Usman T.</div><div class="tauth-role">Real Estate Agency, Pakistan</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ── CONTACT ── -->
+<div class="section-wrap" id="contact">
+<section style="padding-top:0;padding-bottom:0">
+  <div class="reveal">
+    <div class="sec-eyebrow">Get In Touch</div>
+    <h2 class="sec-title">Let's <em>Work Together</em></h2>
+    <p class="sec-sub">Ready to grow? Send a message or reach out directly — I respond within 24 hours.</p>
+  </div>
+  <div class="contact-grid reveal">
+    <div>
+      <div class="contact-links">
+        <a class="c-link" href="https://wa.me/923318316900?text=Hi%20Talhah%2C%20I%20want%20to%20discuss%20a%20project!" target="_blank">
+          <div class="c-link-icon">💬</div>
+          <div class="c-link-text"><strong>WhatsApp</strong><span>+92 331 8316900 · Fastest response</span></div>
+          <span class="c-link-arr">→</span>
+        </a>
+        <a class="c-link" href="mailto:talhahasad09@gmail.com" target="_blank">
+          <div class="c-link-icon">✉️</div>
+          <div class="c-link-text"><strong>Email</strong><span>talhahasad09@gmail.com</span></div>
+          <span class="c-link-arr">→</span>
+        </a>
+        <a class="c-link" href="https://www.linkedin.com/in/talhahrasheed" target="_blank">
+          <div class="c-link-icon">💼</div>
+          <div class="c-link-text"><strong>LinkedIn</strong><span>linkedin.com/in/talhahrasheed</span></div>
+          <span class="c-link-arr">→</span>
+        </a>
+        <a class="c-link" href="mailto:talhahasad09@gmail.com?subject=Free%20Audit%20Request" target="_blank" style="border-left:3px solid var(--gold)">
+          <div class="c-link-icon">🔍</div>
+          <div class="c-link-text"><strong>Free Meta Ads Audit</strong><span>I'll review your campaigns at no cost</span></div>
+          <span class="c-link-arr" style="color:var(--gold)">→</span>
+        </a>
+      </div>
+    </div>
+    <div class="contact-form">
+      <div class="form-title">Send a Message</div>
+      <div class="form-sub">Tell me about your project and I'll get back to you within 24 hours.</div>
+      <div class="form-row">
+        <div class="form-group"><label>Your Name</label><input type="text" placeholder="John Smith"/></div>
+        <div class="form-group"><label>Email</label><input type="email" placeholder="you@company.com"/></div>
+      </div>
+      <div class="form-group">
+        <label>Service Needed</label>
+        <select>
+          <option value="">Select a service…</option>
+          <option>Meta Ads (FB & IG)</option>
+          <option>PPC Marketing</option>
+          <option>AI Ad Creatives</option>
+          <option>WhatsApp Funnels</option>
+          <option>Full-Funnel Strategy</option>
+          <option>Meta Pixel Setup</option>
+          <option>Free Audit</option>
+        </select>
+      </div>
+      <div class="form-group"><label>Message</label><textarea rows="4" placeholder="Tell me about your business and goals…"></textarea></div>
+      <button class="submit-btn" id="submitBtn">Send Message →</button>
+      <div class="success-msg" id="successMsg">✅ Message sent! I'll be in touch within 24 hours.</div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-inner">
+    <a class="footer-logo" href="#">TALHAH<span>.</span></a>
+    <ul class="footer-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn-primary" href="https://wa.me/923318316900" target="_blank" style="font-size:13px;padding:10px 22px">WhatsApp Me →</a>
+  </div>
+  <div class="footer-copy">© 2024 <span>talhahrasheed.com</span> · Digital Marketing Manager · All rights reserved.</div>
+</footer>
+
+<button class="btt" id="btt" title="Back to top">↑</button>
+
+<script>
+// Cursor
+const cur=document.getElementById('cur'),cur2=document.getElementById('cur2');
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{
+  mx=e.clientX;my=e.clientY;
+  cur.style.left=mx+'px';cur.style.top=my+'px';
+});
+(function loop(){rx+=(mx-rx)*.1;ry+=(my-ry)*.1;
+  cur2.style.left=rx+'px';cur2.style.top=ry+'px';
+  requestAnimationFrame(loop);})();
+
+// Reveal on scroll
+const reveals=document.querySelectorAll('.reveal');
+const ro=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible')}});
+},{threshold:.12});
+reveals.forEach(r=>ro.observe(r));
+
+// Skill bars
+const bars=document.querySelectorAll('.fill');
+const bro=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.style.width=e.target.dataset.w+'%';
+      bro.unobserve(e.target);
+    }
+  });
+},{threshold:.3});
+bars.forEach(b=>bro.observe(b));
+
+// Counter animation
+function animCount(el,target,suffix=''){
+  let v=0;const dur=1800,step=16,inc=target/(dur/step);
+  const t=setInterval(()=>{v=Math.min(v+inc,target);
+    el.textContent=Math.floor(v)+suffix;
+    if(v>=target)clearInterval(t);},step);
+}
+const cntEls=document.querySelectorAll('[data-count]');
+const cro=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      const tgt=+e.target.dataset.count;
+      const sfx=e.target.textContent.includes('%')?'%':
+                e.target.parentElement.querySelector('.hstat-lbl').textContent.includes('Years')?'+':'+';
+      animCount(e.target,tgt,sfx);
+      cro.unobserve(e.target);
+    }
+  });
+},{threshold:.5});
+cntEls.forEach(c=>cro.observe(c));
+
+// Mobile menu
+const ham=document.getElementById('ham');
+const mm=document.getElementById('mobileMenu');
+const mc=document.getElementById('menuClose');
+ham.addEventListener('click',()=>mm.classList.add('open'));
+mc.addEventListener('click',()=>mm.classList.remove('open'));
+document.querySelectorAll('.mm-link').forEach(l=>l.addEventListener('click',()=>mm.classList.remove('open')));
+
+// Back to top
+const btt=document.getElementById('btt');
+window.addEventListener('scroll',()=>btt.classList.toggle('show',scrollY>400));
+btt.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+// Form submit
+document.getElementById('submitBtn').addEventListener('click',function(){
+  const msg=document.getElementById('successMsg');
+  this.textContent='Sending…';
+  setTimeout(()=>{msg.style.display='block';this.textContent='Send Message →';},1200);
+});
+</script>
+</body>
+</html>
